@@ -1,0 +1,20 @@
+[
+    {
+        "name": "rice",
+        "category": "grocery",
+        "stock": 20,
+        "price": 60
+    },
+    {
+        "name": "sugar",
+        "category": "grocery",
+        "stock": 10,
+        "price": 45
+    },
+    {
+        "name": "biscuits",
+        "category": "snacks",
+        "stock": 30,
+        "price": 20
+    }
+]
